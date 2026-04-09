@@ -1,0 +1,101 @@
+     @import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+    *{
+         font-family: "Cabin", sans-serif; 
+        }
+    body{
+    margin: 0;
+    padding: 0;
+    }
+    h1 {
+    margin: 12px;
+    padding: 15px;
+    color: rgba(32, 133, 29, 0.567);
+    font-size: 2.5rem;
+    }
+    body{
+    background-color: lemonchiffon;
+    }
+    h2{
+    color: rgb(77, 39, 13);
+    }
+    header{
+    padding: 2rem;
+    background-color: rgb(77, 39, 13);
+    text-align: center;
+    }
+    p{ color: #254e09c4;
+     font-size: 1.2rem;
+    }
+
+    main{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    }
+    input[type="radio"], input[type="checkbox"] {
+    accent-color: rgb(27, 2, 2);
+    }
+    input[type="text"]{
+    width: 50%;
+    padding: 0.2rem;
+    border: 2px solid  rgb(77, 39, 13);
+    border-radius: 5px;
+    background-color: transparent;
+    }
+    input[type="password"]{
+    padding: 0.2rem;
+    width: 15%;
+    border: 2px solid  rgb(77, 39, 13);
+    border-radius: 5px;
+    background-color: transparent;
+    }
+    input[type=email]{
+    width: 40%;
+    padding: 0.2rem;
+    border: 2px solid  rgb(77, 39, 13);
+    border-radius: 5%;
+    background-color: transparent;
+    border-collapse: collapse;
+    }
+    input[type="date"]{
+    width: 7%;
+    border: 2px solid  rgb(77, 39, 13);
+    background-color: transparent;
+    border-radius: 5px;
+    padding: 0.1rem;
+    cursor: pointer;
+    }
+    textarea{
+    border: 2px solid  rgb(77, 39, 13);
+    border-radius: 5px;
+    background-color: transparent;
+    }
+    select{
+    cursor: pointer;
+    background-color: transparent;
+    border-radius: 10%;
+    border-collapse: collapse;
+    }
+    button{
+    cursor: pointer;
+    
+    }
+    th{
+    width: 2%;
+    }
+    details{
+    background-color: rgb(77, 39, 13);
+    }
+    footer{
+    background-color: rgb(77, 39, 13);
+    }
+    .abc{
+    color: #5bd10cc4;
+    text-align: center;
+    }
+    .def{
+    color: #5bd10cc4;
+    text-align: center;
+    }
+
